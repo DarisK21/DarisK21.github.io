@@ -519,3 +519,38 @@ footer {
     border-top: 1px solid var(--card-border);
     margin-top: 50px;
 }
+
+/* Polish: typography, spacing, experience and project cards */
+body { -webkit-font-smoothing: antialiased; line-height: 1.7; }
+.header { padding: 56px 20px 32px; }
+.header h1 { font-size: 3.2rem; line-height: 1.15; }
+.header .tagline { line-height: 1.65; }
+.content { max-width: 1080px; margin-top: 48px; }
+.content-card { padding: 44px; border-radius: 20px; }
+h2 { letter-spacing: -0.02em; }
+h3 { letter-spacing: -0.01em; margin: 36px 0 16px; }
+.lead { font-size: 1.12rem; color: #fff; }
+.text-section { min-width: 0; }
+.tech-tag { border-radius: 9999px; padding: 4px 12px; }
+.role-card { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--card-border); border-left: 3px solid var(--primary); border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+.role-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; line-height: 1.45; }
+.role-head strong { display: block; color: #fff; }
+.role-org { display: block; color: var(--text-muted); font-size: 0.9rem; margin-top: 2px; }
+.role-date { display: inline-block; white-space: nowrap; color: var(--primary-glow); font-size: 0.85rem; font-weight: 600; font-style: normal; }
+.role-card ul { margin-bottom: 0; }
+.role-card ul li { font-size: 0.95rem; margin-bottom: 6px; }
+.project-card { padding: 30px 32px; border-radius: 16px; border-top: 3px solid rgba(59, 130, 246, 0.55); }
+.project-card:hover { transform: translateY(-2px); }
+.project-card h3 { gap: 14px; flex-wrap: wrap; justify-content: space-between; color: #fff; line-height: 1.4; margin-bottom: 6px; }
+.project-card .tech-tag { white-space: nowrap; }
+@media (min-width: 821px) { .image-section { position: sticky; top: 90px; } }
+@media (max-width: 820px) {
+    .header { padding: 36px 16px 24px; }
+    .header h1 { font-size: 2.3rem; }
+    .content { margin-top: 24px; padding: 0 14px; }
+    .content-card { padding: 22px 18px; }
+    .text-section { width: 100%; }
+    .project-card { padding: 22px 18px; }
+    .role-head { flex-direction: column; gap: 4px; }
+    .role-card { padding: 16px 14px; }
+}
